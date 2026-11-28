@@ -1,16 +1,69 @@
-[14796:20756:1124/230422.960:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[14796:22648:1124/230423.004:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[14796:20756:1124/230423.016:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[23984:9156:1124/230424.401:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A42EE3055A1EB6A93757B48756DF51BB will be ignored
-[14796:24328:1124/230444.523:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
-[14796:20756:1124/230444.531:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
-[14796:20756:1124/230444.532:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
-[14796:20756:1124/230444.532:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
-[14796:20756:1124/230444.532:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
-[14796:20756:1124/230444.534:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
-[14796:20756:1124/230444.534:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
-[14796:20756:1124/230444.534:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
-[14796:20756:1124/230444.534:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
-[14796:20756:1124/230445.312:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
-[14796:20756:1124/230445.314:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
-[14796:20756:1124/231521.692:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[12540:12104:1128/183934.677:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[12540:12468:1128/183934.987:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[12540:12104:1128/183935.147:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[16220:20132:1128/183936.888:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-9B95DD5A5FE2001327CD9FE8715FFFD6 will be ignored
+[12540:10512:1128/183938.330:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[12540:10512:1128/183938.366:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[12540:10512:1128/183942.034:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[12540:10512:1128/184015.127:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[12540:12104:1128/184015.216:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[12540:12104:1128/184015.216:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[12540:12104:1128/184015.216:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[12540:12104:1128/184015.216:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[12540:12104:1128/184015.217:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[12540:12104:1128/184015.217:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[12540:12104:1128/184015.217:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[12540:12104:1128/184015.217:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[12540:12104:1128/184016.125:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[12540:12104:1128/184016.125:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[18712:1724:1128/184219.114:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame A-6138C32E9145E0C02B2F21E7D98E0BFB will be ignored
+[12540:10512:1128/184221.278:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,19]
+[12540:12104:1128/184221.287:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,19]
+[12540:12104:1128/184221.287:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,19]
+[12540:12104:1128/184221.287:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,19]
+[12540:12104:1128/184221.287:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,19]
+[12540:12104:1128/184221.288:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,22]
+[12540:12104:1128/184221.288:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,22]
+[12540:12104:1128/184221.288:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,22]
+[12540:12104:1128/184221.288:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,22]
+[12540:12104:1128/184221.595:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[12540:12104:1128/184221.595:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[8704:8832:1128/184403.485:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(103,1-6): warning X4000: use of potentially uninitialized variable (dyn_index_vec4_float4_int)
+
+[8704:3056:1128/184403.607:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(136,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
+C:\fakepath(138,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
+C:\fakepath(174,1): warning X4000: use of potentially uninitialized variable (f_u_int_int_int)
+
+[8704:5292:1128/184404.226:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
+
+[8704:3056:1128/184404.237:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
+
+[8704:8832:1128/184404.253:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
+
+[8704:18824:1128/184404.397:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
+
+[8704:18712:1128/184404.418:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(382,11-39): warning X4008: floating point division by zero
+C:\fakepath(382,11-39): warning X4008: floating point division by zero
+
+[12540:12104:1128/184519.707:ERROR:device_event_log_impl.cc(196)] [18:45:19.702] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[12540:12104:1128/190550.632:ERROR:device_event_log_impl.cc(196)] [19:00:12.425] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[12540:12104:1128/191503.195:ERROR:device_event_log_impl.cc(196)] [19:15:03.182] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[8704:18712:1128/194053.791:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
+
+[12540:12104:1128/194445.593:ERROR:device_event_log_impl.cc(196)] [19:44:45.032] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[8704:20856:1128/194456.295:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
+
+[8704:18824:1128/194456.305:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(382,11-39): warning X4008: floating point division by zero
+C:\fakepath(382,11-39): warning X4008: floating point division by zero
+
+[12540:12104:1128/195935.356:ERROR:device_event_log_impl.cc(196)] [19:59:35.354] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
